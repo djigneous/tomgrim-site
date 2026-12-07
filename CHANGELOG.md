@@ -3,6 +3,10 @@
 thomasgrim.com / GRIM/OS. Versions follow semver from 1.3.0 on: **major** = redesign, **minor** = new features, **patch** = fixes.
 Versions before 1.3.0 were assigned retroactively from the git history, so their grouping is approximate.
 
+## 1.3.39 — 2026-12-06
+- Top bar: `[9] vfx` opens the audio-reactive visualizer at vfx.thomasgrim.com (new tab).
+- Grimamp eye (👁) next to the player clock now opens the same visualizer. Auto-visuals / idle screensaver is still available with `screensaver on|off`.
+
 ## 1.3.38 — 2026-11-16
 - Spotify vanity URLs: `/menace`, `/get-out`, `/walking-green`, `/kids-at-play`, `/robots`, `/no-good`, `/radio-flows`, `/passing-high`, `/fall-changes`, `/hmph`, `/sofa-king-dirty`, `/96-strings`, and `/lift` redirect to the track on Spotify. `/music` and `/spotify` redirect to the tomGRIM artist page.
 
